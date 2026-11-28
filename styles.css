@@ -1,0 +1,48 @@
+/* Rambo Assistant Messaging — no external fonts, no analytics, no cookies */
+:root {
+  --bg: #f7f4ef;
+  --ink: #1c1917;
+  --muted: #57534e;
+  --line: #d6d3d1;
+  --card: #fffdf8;
+  --accent: #1d4e4a;
+  --link: #14532d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 18px/1.6 "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+header, main, footer { width: min(44rem, calc(100% - 2.5rem)); margin-left: auto; margin-right: auto; }
+header {
+  padding: 2.25rem 0 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+header p { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.95rem; }
+h1 { margin: 0; font-size: 1.85rem; letter-spacing: -0.02em; line-height: 1.25; }
+h2 { margin: 2.25rem 0 0.75rem; font-size: 1.35rem; color: var(--accent); }
+h3 { margin: 1.5rem 0 0.5rem; font-size: 1.08rem; }
+nav { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; font-family: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 0.95rem; }
+a { color: var(--link); }
+main { padding: 1.5rem 0 3rem; }
+.lede { font-size: 1.05rem; }
+.notice {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.15rem;
+  margin: 1.25rem 0;
+}
+.notice strong { display: block; margin-bottom: 0.35rem; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.4rem 0; }
+footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem 0 2.5rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-family: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
